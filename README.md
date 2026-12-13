@@ -2,15 +2,13 @@ This is a First my Next JS project
 
 ## Getting Started to Immitate Threads Appliccation
 
-First, run the development server:
+## Local development
 
+Install the locked dependencies with `npm ci`, then run `npm run dev` and open `http://localhost:3000`. This is a Next.js prototype using Clerk for authentication. If a sign-in screen requires credentials, configure your own development instance rather than using someone else's keys.
 
-
-
-Open this page for see deploying 
-https://app.netlify.com/teams/andymagwayer/overview
-
-
+- [Home route](app/%28root%29/page.tsx): start here for the main screen.
+- [Onboarding route](app/%28auth%29/onboarding/page.tsx): start here for the account setup screen.
+- `npm run build` makes the production build; `npm run lint` runs the project's lint script.
 
 ## Learn More
 
